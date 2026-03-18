@@ -1,0 +1,8 @@
+This is a sample secret message for CipherVault file encryption demo.
+
+CipherVault supports encrypting entire text files using classical ciphers.
+Try encrypting this file with Caesar shift 7 or Vigenere keyword SECURE.
+
+Cybersecurity starts with understanding the basics of encryption.
+Classical ciphers like Caesar and Vigenere laid the foundation for modern cryptography.
+Today we use AES and RSA, but the principles remain the same.
